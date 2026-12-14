@@ -12,7 +12,7 @@ knowledge-base/
 ├── stats.py             ← 分析记录审计脚本（统计/校验/回写）
 ├── templates/
 │   └── model-template.md ← 新增模型的标准模板
-├── 01-value-investing/   ← 价值投资体系（M01-M06、M18、M19、M21-M24）
+├── 01-value-investing/   ← 价值投资体系（M01-M06、M18、M19、M21-M24、M30）
 ├── 02-futures-arbitrage/ ← 期货套利体系（M07-M09）
 ├── 03-trading-risk/      ← 交易与风控体系（M10-M12、M20）
 ├── 04-technical/         ← 技术分析体系（M13、M29）
